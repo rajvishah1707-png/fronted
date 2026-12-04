@@ -207,7 +207,7 @@ const Dashboard = () => {
     ========================================= */
 
     return (
-        <div className="citizen-dashboard">
+        <div className="citizen-dashboard municipal-citizen">
 
             {/* ======================================
                 HEADER
@@ -401,12 +401,7 @@ const Dashboard = () => {
                     </span>
 
                     <h1>
-                        Your City.
-                        <br />
-
-                        <span>
-                            Your Voice. Your Future.
-                        </span>
+                        City services at your fingertips.
                     </h1>
 
                     <p>
@@ -448,6 +443,16 @@ const Dashboard = () => {
 
                 </div>
 
+            <div className="municipal-city-panel">
+                    <div className="municipal-city-caption"><span>CONNECTED CITY · BETTER TOMORROW</span><h2>Your city, your future.</h2><p>One digital gateway for everyday civic needs.</p></div>
+                    <svg className="municipal-skyline" viewBox="0 0 600 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+                    <defs><linearGradient id="citySky" x2="0" y2="1"><stop stopColor="#367fbd"/><stop offset="1" stopColor="#c5e2ee"/></linearGradient></defs>
+                    <rect width="600" height="300" fill="url(#citySky)"/><circle cx="475" cy="65" r="37" fill="#f9e5b7"/>
+                    <path d="M0 205L90 120 160 180 250 95 350 180 460 110 600 195V300H0Z" fill="#548f9d"/>
+                    {[[15,130,65],[90,95,52],[155,155,60],[225,65,70],[310,120,55],[380,85,65],[460,145,50],[520,105,65]].map(([x,y,w],i)=><g key={x}><rect x={x} y={y} width={w} height={245-y} rx="3" fill={i%2?"#245479":"#356b90"}/>{Array.from({length:Math.floor((235-y)/20)},(_,j)=><g key={j}><rect x={x+12} y={y+12+j*20} width="10" height="8" fill="#c6e4ed"/><rect x={x+w-22} y={y+12+j*20} width="10" height="8" fill="#c6e4ed"/></g>)}</g>)}
+                    <path d="M0 250Q150 220 300 255T600 245V300H0Z" fill="#176b86"/><path d="M0 272Q150 242 300 277T600 267" fill="none" stroke="#8ccbd9" strokeWidth="3"/>
+                    </svg>
+                </div>
             </section>
 
 
@@ -455,7 +460,87 @@ const Dashboard = () => {
                 QUICK ACCESS
             ====================================== */}
 
-            <section className="dashboard-section">
+            <section className="complaint-summary">
+
+                <div>
+
+                    <span className="section-label">
+                        MY ACTIVITY
+                    </span>
+
+                    <h2>
+                        Your application overview
+                    </h2>
+
+                    <p>
+                        Keep track of your government
+                        service applications from one
+                        place.
+                    </p>
+
+                </div>
+
+
+                <div className="summary-grid">
+
+                    {applicationError && <p role="alert">{applicationError}. Retrying automatically.</p>}
+                    <div className="summary-card">
+
+                        <strong>
+                            {applicationCount}
+                        </strong>
+
+                        <span>
+                            Total Applications
+                        </span>
+
+                    </div>
+
+
+                    <div className="summary-card">
+
+                        <strong>
+                            {pendingCount}
+                        </strong>
+
+                        <span>
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div className="summary-card"><strong>{inProgressCount}</strong><span>In Progress</span></div>
+
+                    <div className="summary-card">
+
+                        <strong>
+                            {approvedCount}
+                        </strong>
+
+                        <span>
+                            Approved
+                        </span>
+
+                    </div>
+
+
+                    <div className="summary-card">
+
+                        <strong>
+                            {completedCount}
+                        </strong>
+
+                        <span>
+                            Completed
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+<section className="dashboard-section">
 
                 <div className="section-heading">
 
@@ -854,86 +939,7 @@ const Dashboard = () => {
                 APPLICATION SUMMARY
             ====================================== */}
 
-            <section className="complaint-summary">
-
-                <div>
-
-                    <span className="section-label">
-                        MY ACTIVITY
-                    </span>
-
-                    <h2>
-                        Your application overview
-                    </h2>
-
-                    <p>
-                        Keep track of your government
-                        service applications from one
-                        place.
-                    </p>
-
-                </div>
-
-
-                <div className="summary-grid">
-
-                    {applicationError && <p role="alert">{applicationError}. Retrying automatically.</p>}
-                    <div className="summary-card">
-
-                        <strong>
-                            {applicationCount}
-                        </strong>
-
-                        <span>
-                            Total Applications
-                        </span>
-
-                    </div>
-
-
-                    <div className="summary-card">
-
-                        <strong>
-                            {pendingCount}
-                        </strong>
-
-                        <span>
-                            Pending
-                        </span>
-
-                    </div>
-
-
-                    <div className="summary-card"><strong>{inProgressCount}</strong><span>In Progress</span></div>
-
-                    <div className="summary-card">
-
-                        <strong>
-                            {approvedCount}
-                        </strong>
-
-                        <span>
-                            Approved
-                        </span>
-
-                    </div>
-
-
-                    <div className="summary-card">
-
-                        <strong>
-                            {completedCount}
-                        </strong>
-
-                        <span>
-                            Completed
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </section>
+            
 
 
             {/* ======================================
