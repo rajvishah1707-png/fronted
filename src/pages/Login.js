@@ -42,16 +42,6 @@ const Login = () => {
     const [resendCountdown, setResendCountdown] = useState(0);
 
     useEffect(() => {
-        const adminLoggedIn =
-            localStorage.getItem("adminLoggedIn") === "true";
-        const adminData = localStorage.getItem("admin");
-
-        if (adminLoggedIn || adminData) {
-            localStorage.removeItem("admin");
-            localStorage.removeItem("adminLoggedIn");
-            localStorage.removeItem("adminToken");
-        }
-
         const token = localStorage.getItem("smartCityToken");
         const userData = localStorage.getItem("smartCityUser");
 
@@ -174,10 +164,6 @@ const Login = () => {
         setLoading(true);
 
         try {
-            localStorage.removeItem("admin");
-            localStorage.removeItem("adminLoggedIn");
-            localStorage.removeItem("adminToken");
-
             const response = await fetch(`${AUTH_API_URL}/verify-login-otp`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
