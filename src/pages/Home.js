@@ -20,7 +20,9 @@ const Home = () => {
         style={{
           background: "#123b63",
           color: "white",
-          padding: "20px 60px",
+          padding: "20px clamp(16px, 5vw, 60px)",
+          flexWrap: "wrap",
+          gap: "16px",
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
@@ -28,7 +30,7 @@ const Home = () => {
       >
 
         <h2 style={{ margin: 0 }}>
-          Smart City
+          Smart City Citizen Platform
         </h2>
 
         <div>
@@ -71,14 +73,14 @@ const Home = () => {
 
       <section
         style={{
-          padding: "100px 60px",
+          padding: "clamp(48px, 8vw, 100px) clamp(16px, 5vw, 60px)",
           textAlign: "center",
         }}
       >
 
         <h1
           style={{
-            fontSize: "52px",
+            fontSize: "clamp(32px, 5vw, 52px)",
             color: "#123b63",
             marginBottom: "20px",
           }}
@@ -130,7 +132,7 @@ const Home = () => {
           display: "flex",
           justifyContent: "center",
           gap: "25px",
-          padding: "20px 50px 80px",
+          padding: "20px clamp(16px, 5vw, 50px) 80px",
           flexWrap: "wrap",
         }}
       >
