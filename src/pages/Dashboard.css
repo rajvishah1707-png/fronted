@@ -620,3 +620,31 @@
     align-items: center;
     justify-content: center;
 }
+
+/* Premium citizen portal — scoped presentation overrides */
+.citizen-dashboard { background:#f4f7fb; color:#0f2744; font-family:Inter,"Segoe UI",Arial,sans-serif; }
+.citizen-dashboard .citizen-header { height:auto; min-height:76px; padding:14px 4%; flex-wrap:wrap; gap:12px; box-shadow:0 4px 24px #0f274409; }
+.citizen-dashboard .citizen-brand { min-width:0; }
+.citizen-dashboard .citizen-logo { background:linear-gradient(145deg,#0f2744,#0891b2); box-shadow:0 5px 14px #0891b233; }
+.citizen-dashboard .citizen-nav { display:flex; flex-wrap:wrap; gap:4px; }
+.citizen-dashboard .citizen-nav button { font-weight:600; padding:10px 12px; white-space:nowrap; }
+.citizen-dashboard .citizen-nav button.active { background:#e5f3f8; color:#075985; }
+.citizen-dashboard .citizen-hero { margin:24px 4% 0; border-radius:24px; min-height:310px; padding:48px 5%; background:radial-gradient(circle at 85% 15%,#0891b255,transparent 42%),linear-gradient(120deg,#0f2744,#164e63); box-shadow:0 16px 40px #0f27441a; }
+.citizen-dashboard .citizen-hero h1 { font-size:clamp(32px,4.5vw,54px); letter-spacing:-1.5px; }
+.citizen-dashboard .hero-buttons button:not(.secondary) { background:#087e99; }
+.citizen-dashboard .dashboard-section,.citizen-dashboard .services-section,.citizen-dashboard .about-section,.citizen-dashboard .complaint-summary { padding:42px 5%; }
+.citizen-dashboard .section-heading { text-align:left; max-width:none; margin:0 auto 24px; }
+.citizen-dashboard .section-heading h2,.citizen-dashboard .about-content h2,.citizen-dashboard .complaint-summary h2,.citizen-dashboard .notification-preview h2 { font-size:clamp(23px,3vw,30px); letter-spacing:-.6px; }
+.citizen-dashboard .quick-grid,.citizen-dashboard .services-grid { max-width:none; gap:18px; }
+.citizen-dashboard .quick-card,.citizen-dashboard .service-card { border:1px solid #dce5ee; border-radius:18px; padding:24px; box-shadow:0 5px 20px #0f274407; transition:transform .18s ease,box-shadow .18s ease; }
+.citizen-dashboard .quick-card:hover { transform:translateY(-3px); box-shadow:0 12px 28px #0f274414; }
+.citizen-dashboard .quick-icon { background:#e6f5f8; color:#087e99; }
+.citizen-dashboard .quick-card p { min-height:0; }
+.citizen-dashboard .summary-grid { grid-template-columns:repeat(3,minmax(90px,1fr)); }
+.citizen-dashboard .summary-card { background:#fff; border:1px solid #dce5ee; box-shadow:0 4px 16px #0f274408; }
+.citizen-dashboard .summary-card strong { color:#0f2744; font-variant-numeric:tabular-nums; }
+.citizen-dashboard .notification-preview { margin:16px 4%; border-radius:18px; padding:32px 4%; background:#123b56; }
+.citizen-dashboard button:focus-visible { outline:3px solid #0891b2; outline-offset:3px; }
+@media(max-width:1100px){.citizen-dashboard .citizen-nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px;}.citizen-dashboard .citizen-header{position:relative;}}
+@media(max-width:750px){.citizen-dashboard .citizen-hero{padding:32px 22px;min-height:0;}.citizen-dashboard .citizen-brand h2{font-size:17px;}.citizen-dashboard .summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.citizen-dashboard .citizen-header{padding:12px 4%;}.citizen-dashboard .citizen-logout{margin-left:0;}.citizen-dashboard .quick-card{padding:20px;}}
+@media(prefers-reduced-motion:reduce){.citizen-dashboard .quick-card,.citizen-dashboard button{transition:none;}.citizen-dashboard .quick-card:hover,.citizen-dashboard button:hover{transform:none;}}
