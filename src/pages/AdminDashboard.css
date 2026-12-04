@@ -1639,3 +1639,31 @@
     }
 
 }
+
+/* Premium administration portal — scoped presentation overrides */
+.admin-dashboard-page,.admin-dashboard-page .admin-content-area { background:#f4f7fb; color:#0f2744; }
+.admin-dashboard-page .admin-sidebar { background:#0f2744; border-color:#203b56; }
+.admin-dashboard-page .sidebar-brand,.admin-dashboard-page .sidebar-bottom { border-color:#ffffff18; }
+.admin-dashboard-page .sidebar-logo,.admin-dashboard-page .mini-avatar,.admin-dashboard-page .sidebar-nav-item.active { background:#087e99; box-shadow:0 4px 14px #00000016; }
+.admin-dashboard-page .sidebar-nav-item { color:#c3d3e3; font-size:13px; }
+.admin-dashboard-page .sidebar-nav-item:hover { background:#ffffff12; }
+.admin-dashboard-page .nav-heading { color:#91abc2; font-size:10px; }
+.admin-dashboard-page .sidebar-admin-mini { background:#ffffff0d; }
+.admin-dashboard-page .admin-topbar { box-shadow:0 4px 20px #0f274407; }
+.admin-dashboard-page .welcome-banner { border-radius:22px; background:radial-gradient(circle at 85% 20%,#0891b255,transparent 45%),linear-gradient(120deg,#0f2744,#164e63); }
+.admin-dashboard-page .welcome-label { color:#a5e4ef; }
+.admin-dashboard-page .welcome-actions button:not(.secondary-welcome-btn) { background:#087e99; }
+.admin-dashboard-page .content-heading span,.admin-dashboard-page .panel-header button,.admin-dashboard-page .activity-footer button { color:#087e99; }
+.admin-dashboard-page .main-stat-card,.admin-dashboard-page .dashboard-panel,.admin-dashboard-page .management-card { border:1px solid #dce5ee; border-radius:16px; box-shadow:0 5px 20px #0f274408; }
+.admin-dashboard-page .main-stat-card:hover,.admin-dashboard-page .management-card:hover { border-color:#9bcbd5; box-shadow:0 12px 28px #0f274414; }
+.admin-dashboard-page .large-stat-number { font-size:clamp(25px,3vw,34px); color:#0f2744; font-variant-numeric:tabular-nums; }
+.admin-dashboard-page .large-stat-label { font-size:12px; color:#52677c; }
+.admin-dashboard-page .stat-bottom { font-size:11px; }
+.admin-dashboard-page .management-content h3 { font-size:14px; }
+.admin-dashboard-page .management-content p { font-size:12px; padding-right:18px; color:#52677c; }
+.admin-dashboard-page .topbar-avatar,.admin-dashboard-page .citizens-icon,.admin-dashboard-page .citizens-management { background:#e6f5f8; color:#087e99; }
+.admin-dashboard-page .management-card { min-height:150px; }
+.admin-dashboard-page button:focus-visible { outline:3px solid #22b8cf; outline-offset:2px; }
+@media(max-width:800px){.admin-dashboard-page .sidebar-nav-item{font-size:12px;}}
+@media(max-width:600px){.admin-dashboard-page{display:block;}.admin-dashboard-page .admin-sidebar{display:flex;position:relative;width:100%;min-height:0;}.admin-dashboard-page .sidebar-brand{height:56px;justify-content:flex-start;padding:0 14px;}.admin-dashboard-page .sidebar-brand>div:last-child{display:block;}.admin-dashboard-page .sidebar-nav{display:flex;overflow-x:auto;gap:6px;padding:8px 12px;}.admin-dashboard-page .sidebar-nav-item{width:auto;flex-shrink:0;padding:0 10px;}.admin-dashboard-page .sidebar-nav-item span:last-child{display:inline;}.admin-dashboard-page .sidebar-bottom{padding:8px 12px;}.admin-dashboard-page .sidebar-admin-mini{display:none;}.admin-dashboard-page .sidebar-logout{font-size:12px;}.admin-dashboard-page .admin-topbar{position:relative;height:auto;min-height:68px;flex-wrap:wrap;gap:8px;padding:12px;}.admin-dashboard-page .topbar-right{flex-wrap:wrap;}}
+@media(prefers-reduced-motion:reduce){.admin-dashboard-page .main-stat-card,.admin-dashboard-page .management-card,.admin-dashboard-page button{transition:none;}.admin-dashboard-page .main-stat-card:hover,.admin-dashboard-page .management-card:hover,.admin-dashboard-page button:hover{transform:none;}}
