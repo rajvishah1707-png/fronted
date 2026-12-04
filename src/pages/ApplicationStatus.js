@@ -33,7 +33,7 @@ function ServicePayment({ applicationId }) {
                     ? `Payment status: ${payment.status}${payment.application.feePaise == null ? "" : ` · ${money(payment.application.feePaise)}`}`
                     : "Checking payment status…"}
             </p>
-            <p>Payment opens after approval or when processing begins, if a payable fee is set.</p>
+            <p>Payment opens after approval or when processing begins, if a payable fee is set. Use View Payment Status to check fees and available payment actions.</p>
             <div className="status-payment-actions">
                 <Link className="status-payment-button" to={destination}>View Payment Status</Link>
                 {canPay ? <Link className="status-payment-button primary" to={destination}>Pay Fee</Link>
@@ -308,6 +308,14 @@ function ApplicationStatus() {
                             <div className="card-title">
                                 <h2>Current Status</h2>
                                 <p>{application.status || "Pending"}</p>
+                                <p>{({
+                                    Pending: "Your application has been submitted. Check back for review updates.",
+                                    "Under Review": "The administrator is reviewing your application and documents.",
+                                    "In Progress": "Your application is being processed. Check the payment section for available actions.",
+                                    Approved: "Your application is approved. Check the payment section for any applicable fee.",
+                                    Rejected: "Your application was rejected. Review the available application details.",
+                                    Completed: "Your application is complete. View payment status for any available receipt."
+                                })[application.status || "Pending"] || "Check the application details for updates."}</p>
                             </div>
                             <p>Last updated: {application.updatedAt
                                 ? new Date(application.updatedAt).toLocaleString("en-IN")
