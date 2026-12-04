@@ -9,3 +9,13 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   background: #f8fafc;
 }
+/* Shared citizen portal design system — visual styling only */
+:is(.city-services-page,.complaints-page,.my-applications-page,.digital-documents-page,.ai-page,.notifications-page,.profile-page,.management-page){font-family:Inter,"Segoe UI",Arial,sans-serif;background:#f4f7fb;color:#17365e}
+:is(.city-services-page,.complaints-page,.my-applications-page,.digital-documents-page,.notifications-page,.profile-page,.management-page) :is(.city-services-header,.complaints-header,.my-applications-header,.documents-header,.notifications-header,.profile-header,.management-header){background:#fff;color:#17365e;border-bottom:1px solid #dce5ee;box-shadow:0 4px 16px #17365e08}
+:is(.city-services-page,.complaints-page,.my-applications-page,.digital-documents-page,.notifications-page,.profile-page,.management-page) :is(.service-card,.application-card,.complaint-form-card,.stat-card,.document-card,.document-stat-card,.profile-card,.management-card,.management-stat){background:#fff;border:1px solid #dce5ee;border-radius:16px;box-shadow:0 5px 18px #17365e08}
+:is(.city-services-page,.complaints-page,.my-applications-page,.digital-documents-page,.notifications-page,.profile-page,.management-page,.ai-page) :is(input,select,textarea):focus-visible{outline:2px solid #174c96;outline-offset:2px}
+:is(.city-services-page,.my-applications-page,.digital-documents-page,.ai-page) :is(.view-service-btn,.upload-btn,.send-ai-btn){background:#174c96;color:#fff;border-radius:9px}
+.ai-page .ai-chat-card{border:1px solid #dce5ee;border-radius:18px;box-shadow:0 5px 20px #17365e0a}.ai-page .ai-sidebar{background:#102d60}
+.management-page .management-nav{gap:12px;flex-wrap:wrap}.management-page .management-nav a{border-radius:8px}
+.municipal-citizen .citizen-header{grid-template-columns:1fr auto;gap:10px 20px}.municipal-citizen .citizen-nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:12px;padding:8px 0 4px;border-top:1px solid #e5ebf3;overflow-x:auto}.municipal-citizen .citizen-nav button{font-size:13px;padding:10px 14px;border-radius:8px}.municipal-citizen .citizen-user-info{display:flex}.municipal-citizen .citizen-nav button.active{background:#e5eefc;color:#174c96}
+@media(max-width:750px){.municipal-citizen .citizen-user-info{display:none}.municipal-citizen .citizen-nav{justify-content:flex-start;gap:8px}.municipal-citizen .citizen-nav button{font-size:12px;padding:9px 12px}}
