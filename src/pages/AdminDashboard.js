@@ -293,7 +293,7 @@ function AdminDashboard() {
 
     return (
 
-        <div className="admin-dashboard-page">
+        <div className="admin-dashboard-page municipal-admin">
 
 
             {/* =================================================
@@ -1138,7 +1138,14 @@ function AdminDashboard() {
                             </div>
 
 
-                            <div className="status-list">
+                            <div className="municipal-chart" aria-label="Application counts by status">
+{[["Pending","pendingApplications"],["Review","underReviewApplications"],["Progress","inProgressApplications"],["Approved","approvedApplications"],["Rejected","rejectedApplications"],["Completed","completedApplications"]].map(([label,key]) => {
+const value = Number(statistics[key]) || 0;
+const max = Math.max(1, ...["pendingApplications","underReviewApplications","inProgressApplications","approvedApplications","rejectedApplications","completedApplications"].map(k=>Number(statistics[k])||0));
+return <div className="municipal-chart-column" key={key}><strong>{displayValue(value)}</strong><div className="municipal-chart-track"><div style={{height: loading || statsError ? "0%" : (value/max*100)+"%"}} /></div><span>{label}</span></div>;
+})}
+</div>
+<div className="status-list">
 
 
                                 {/* Pending */}
