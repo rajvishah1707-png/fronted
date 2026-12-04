@@ -416,39 +416,14 @@ function MyApplications() {
 
                                     <div className="application-card-bottom">
 
-                                        <div className="application-progress">
-
-                                            <span className="progress-dot active">
-                                            </span>
-
-                                            <span className="progress-line">
-                                            </span>
-
-                                            <span
-                                                className={
-                                                    application.status ===
-                                                        "Approved" ||
-                                                    application.status ===
-                                                        "Completed"
-                                                        ? "progress-dot active"
-                                                        : "progress-dot"
-                                                }
-                                            >
-                                            </span>
-
-                                            <span className="progress-line">
-                                            </span>
-
-                                            <span
-                                                className={
-                                                    application.status ===
-                                                        "Completed"
-                                                        ? "progress-dot active"
-                                                        : "progress-dot"
-                                                }
-                                            >
-                                            </span>
-
+                                        <div className="application-progress" aria-label="Application progress">
+                                            {application.status === "Rejected" ? <span className="progress-stage">Application rejected</span> : <>
+                                                <span className="progress-stage"><span className="progress-dot active" />Submitted</span>
+                                                <span className="progress-line" />
+                                                <span className="progress-stage"><span className={["Approved", "Completed"].includes(application.status) ? "progress-dot active" : "progress-dot"} />Approved</span>
+                                                <span className="progress-line" />
+                                                <span className="progress-stage"><span className={application.status === "Completed" ? "progress-dot active" : "progress-dot"} />Completed</span>
+                                            </>}
                                         </div>
 
 
@@ -492,8 +467,7 @@ function MyApplications() {
                         </h2>
 
                         <p>
-                            You have not submitted
-                            any service applications yet.
+                            {applications.length ? "No applications match this status. Try another filter." : "You have not submitted any service applications yet."}
                         </p>
 
                         <button

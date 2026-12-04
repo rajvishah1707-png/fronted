@@ -579,3 +579,7 @@
         gap: 18px;
     }
 }
+.my-applications-page .application-progress { flex-wrap: wrap; gap: 8px; }
+.my-applications-page .progress-stage { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #475569; }
+.my-applications-page .progress-line { width: 18px; }
+@media (max-width: 600px) { .my-applications-page .application-card-bottom { flex-wrap: wrap; gap: 16px; } }

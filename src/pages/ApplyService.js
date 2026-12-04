@@ -333,8 +333,7 @@ function ApplyService() {
 
 
                         <ValidatedForm onSubmit={handleSubmit}>
-                            <h3>Supporting Documents</h3>
-                            <DocumentSelector requirements={service.requiredDocuments || []} value={documents} onChange={setDocuments} onBusyChange={setDocumentUploadBusy} disabled={loading || documentUploadBusy} />
+                            <p className="apply-step-note">1. Review your registered details. <button type="button" className="apply-profile-link" onClick={() => navigate("/profile")}>Edit Profile</button> if any information is incorrect.</p>
 
                             <div className="form-row">
 
@@ -446,6 +445,7 @@ function ApplyService() {
                                 />
 
                             </div>
+                            <h3 className="apply-step-heading">2. Application Details</h3>
 
 
                             <div className="form-group">
@@ -484,8 +484,9 @@ function ApplyService() {
                                 />
 
                             </div>
-
-
+                            <h3 className="apply-step-heading">3. Identity &amp; Supporting Documents</h3>
+                            <p className="apply-step-note">Use the document types listed for this service. Identity proof is needed only when listed as a requirement.</p>
+                            <DocumentSelector requirements={service.requiredDocuments || []} value={documents} onChange={setDocuments} onBusyChange={setDocumentUploadBusy} disabled={loading || documentUploadBusy} />
                             <button
                                 type="submit"
                                 className="submit-application-button"
