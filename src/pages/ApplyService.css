@@ -514,3 +514,6 @@
         height: 53px;
     }
 }
+.apply-page .apply-step-heading { margin: 24px 0 12px; padding-top: 18px; border-top: 1px solid #dce5ed; color: #123b63; font-size: 18px; font-weight: 700; }
+.apply-page .apply-step-note { color: #526b84; font-size: 14px; line-height: 1.6; margin: 0 0 16px; }
+.apply-page .apply-profile-link { color: #075985; text-decoration: underline; background: none; border: 0; cursor: pointer; font: inherit; }
