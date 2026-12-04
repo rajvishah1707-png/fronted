@@ -13,10 +13,6 @@ const AdminLogin = () => {
     const [error, setError] = useState("");
 
     const handleCitizenLogin = () => {
-        localStorage.removeItem("admin");
-        localStorage.removeItem("adminLoggedIn");
-        localStorage.removeItem("adminToken");
-
         navigate("/login");
     };
 
@@ -76,10 +72,6 @@ const AdminLogin = () => {
                     "Admin authentication token was not received."
                 );
             }
-
-            /* Clear citizen session */
-            localStorage.removeItem("smartCityToken");
-            localStorage.removeItem("smartCityUser");
 
             /* Save admin session */
             localStorage.setItem(
